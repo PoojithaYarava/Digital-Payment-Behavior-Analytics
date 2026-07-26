@@ -1,5 +1,21 @@
-# Digital Payment Behavior Analytics
+# Digital Payment Transaction Analytics & Fraud Detection Platform
 
-Customer Insights, Fraud Detection & Transaction Intelligence
+An end-to-end fintech analytics project that analyzes millions of digital payment transactions to uncover customer transaction patterns, detect fraudulent activities, generate business insights, and build interactive dashboards using SQL, Python, Machine Learning, and Power BI.
 
-Project Status: Phase 1 – Data Collection
+## Tech Stack
+
+- Python
+- PostgreSQL
+- SQL
+- Pandas
+- NumPy
+- Scikit-learn
+- XGBoost
+- Matplotlib
+- Plotly
+- Power BI
+- Git & GitHub
+
+## Dataset
+
+PaySim Mobile Money Transactions Dataset

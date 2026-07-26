@@ -1,6 +1,10 @@
 __pycache__/
 *.pyc
+#jupyter notebook checkpoints
 .ipynb_checkpoints/
+#virtual Environments
 venv/
 .env
 .vscode/
+#Ignore datasets
+data/raw/*.csv
