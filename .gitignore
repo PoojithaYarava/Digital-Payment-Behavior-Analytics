@@ -8,3 +8,4 @@ venv/
 .vscode/
 #Ignore datasets
 data/raw/*.csv
+data/processed/*.csv
