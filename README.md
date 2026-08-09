@@ -31,3 +31,12 @@ The repository now includes a PostgreSQL-based SQL analytics module under `sql/`
 - Reusable reporting views and optional helper functions
 
 The cleaned dataset used by the SQL layer is stored at `data/processed/payment_transactions_processed.csv`.
+
+## Machine Learning
+
+Phase 5 adds the fraud detection and customer segmentation workflow:
+
+- `notebooks/04_Fraud_Detection.ipynb`
+- `notebooks/05_Customer_Segmentation.ipynb`
+- `models/` for saved trained artifacts
+- `reports/figures/` for ML visualizations
